@@ -1,4 +1,4 @@
-# AirReads（轻办公）
+# BaseOffice（轻办公）
 
 **3 MB 的安卓文档阅读器**：不装 Office，也能打开 PPT、Word、Excel、PDF、EPUB、Markdown。
 纯本地解析、完全离线、无广告、免登录，Android 5.0 及以上可用。
@@ -10,6 +10,7 @@
 - 包名 / Package: `cn.lttac.office`
 - 支持 / Formats: `.doc .docx .xls .xlsx .csv .ppt .pptx .pdf .md .epub .txt`
 - 体积 / Size: 约 3.1 MB（arm 版 3,259,453 字节）
+- 曾用名 / Former names: LitePreview、AirReads（包名 `cn.lttac.office` 始终未变）
 - 作者 / Author: hewei2723（个人开发者）· hewei2723@qq.com
 
 ## 下载 / Download
@@ -18,8 +19,8 @@
 
 | 架构 | 文件 | 适用 |
 |---|---|---|
-| arm64-v8a + armeabi-v7a | `AirReads-arm.apk` | 绝大多数安卓手机、平板、电视盒子 |
-| x86_64 | `AirReads-x86_64.apk` | 模拟器、WSA、Chromebook |
+| arm64-v8a + armeabi-v7a | `BaseOffice-arm.apk`（v1.26.120401 资产名仍为 `AirReads-arm.apk`） | 绝大多数安卓手机、平板、电视盒子 |
+| x86_64 | `BaseOffice-x86_64.apk`（同上，资产名 `AirReads-x86_64.apk`） | 模拟器、WSA、Chromebook |
 
 安装包已签名（CN=hewei2723, OU=lttac），可直接覆盖安装升级。
 
