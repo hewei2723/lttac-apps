@@ -1,5 +1,8 @@
 # BaseOffice — Tiny Doc Reader for Android
 
+> ### [▶ Get BaseOffice on Google Play](https://play.google.com/store/apps/details?id=cn.lttac.office)
+> **3 MB · free · no ads · no login · works offline**
+
 BaseOffice (Chinese name 轻办公) is a **3 MB offline document reader for Android** that opens Word, Excel,
 PowerPoint, PDF, EPUB, Markdown and plain-text files **without Microsoft Office, WPS or any other office
 suite installed**. Documents are parsed and rendered on the phone itself — nothing is uploaded, no account
@@ -117,19 +120,21 @@ Full policy: <https://liteoffice.hewei2723.workers.dev/>
 
 ## Download
 
+**The recommended way to install is Google Play** — automatic updates, Play Protect scanning, and no APK
+sideloading:
+
+### ▶ [BaseOffice on Google Play](https://play.google.com/store/apps/details?id=cn.lttac.office)
+*Android 7.0+, free, no ads, no in-app purchases.*
+
 | Channel | Requirement | Where |
 | --- | --- | --- |
-| Direct APK | Android 5.0+ | [Releases](../../releases/latest) or <https://office.lttac.cn/en/> |
-| Google Play | Android 7.0+ | <https://play.google.com/store/apps/details?id=cn.lttac.office> |
+| **Google Play (recommended)** | Android 7.0+ | <https://play.google.com/store/apps/details?id=cn.lttac.office> |
 | AppGallery (HarmonyOS) | HarmonyOS 5.0+ | <https://appgallery.huawei.com/app/detail?id=cn.lttac.office> |
+| Direct APK (no Play services) | Android 5.0+ | <https://office.lttac.cn/en/> |
 
-| ABI | Asset | Typical device |
-| --- | --- | --- |
-| `arm64-v8a` + `armeabi-v7a` | `BaseOffice-arm.apk` | phones, tablets |
-| `x86_64` | `BaseOffice-x86_64.apk` | emulators, WSA, Chromebooks |
-
-Older releases still carry the previous product name in their asset filenames
-(`AirReads-arm.apk`, `LitePreview-arm.apk`); they install and update the same package, `cn.lttac.office`.
+The direct APK is kept for phones and tablets without Google Play services, for Android 5.0–6.x devices, and
+for emulators/WSA (`x86_64`). It is the same package, signed `CN=hewei2723, OU=lttac`, and installs over an
+older build without uninstalling.
 
 APKs are signed with `CN=hewei2723, OU=lttac` and installed over an older build without uninstalling.
 
@@ -148,6 +153,9 @@ desktop.
 
 **Is there a Chinese version?** The same app has a Chinese UI and a full Chinese site at
 <https://office.lttac.cn/>.
+
+**Is it on Google Play?** Yes — <https://play.google.com/store/apps/details?id=cn.lttac.office>. Play
+builds require Android 7.0+ and update automatically; the direct APK covers Android 5.0–6.x.
 
 **Any more questions?** The website keeps a longer FAQ: <https://office.lttac.cn/en/faq/>
 
