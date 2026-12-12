@@ -153,8 +153,9 @@ desktop.
 
 ## Version history
 
-The current app version is **1.26.121001** (December 2026). Release builds are attached to
-[Releases](../../releases); the website always carries the newest package and its SHA-256.
+The current app version is **1.26.121001** (December 2026). Release binaries are attached to
+[Releases](../../releases) and can trail the website by a few days; <https://office.lttac.cn/en/> always
+carries the newest package together with its SHA-256.
 
 Recent changes: Word reading mode keeps text colour, bold and italics; night inversion for original-layout
 Word; smoother top fade while reading; single-page Word and PDF documents are vertically centred in scroll
