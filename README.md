@@ -128,6 +128,9 @@ Full policy: <https://liteoffice.hewei2723.workers.dev/>
 | `arm64-v8a` + `armeabi-v7a` | `BaseOffice-arm.apk` | phones, tablets |
 | `x86_64` | `BaseOffice-x86_64.apk` | emulators, WSA, Chromebooks |
 
+Older releases still carry the previous product name in their asset filenames
+(`AirReads-arm.apk`, `LitePreview-arm.apk`); they install and update the same package, `cn.lttac.office`.
+
 APKs are signed with `CN=hewei2723, OU=lttac` and installed over an older build without uninstalling.
 
 ## FAQ
